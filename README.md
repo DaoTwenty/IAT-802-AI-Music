@@ -1,1 +1,1 @@
-# IAT-802-AI-Music
+# AI Music survey for IAT 802
